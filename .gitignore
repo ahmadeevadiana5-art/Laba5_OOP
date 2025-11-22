@@ -1,0 +1,39 @@
+# C++ 
+*.exe 
+*.out 
+*.app 
+*.o 
+*.a 
+*.so 
+*.dll 
+ 
+# IDE 
+.vs/ 
+.vscode/ 
+*.sln 
+*.vcxproj 
+*.vcxproj.filters 
+*.app 
+*.o 
+*.a 
+*.so 
+*.dll 
+ 
+# IDE 
+.vs/ 
+.vscode/ 
+*.sln 
+*.vcxproj 
+*.vcxproj.filters 
+*.app 
+*.o 
+*.a 
+*.so 
+*.dll 
+ 
+# IDE 
+.vs/ 
+.vscode/ 
+*.sln 
+*.vcxproj 
+*.vcxproj.filters 
